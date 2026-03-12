@@ -1,0 +1,5 @@
+scrapy
+trafilatura
+rich
+python-dotenv
+tqdm
